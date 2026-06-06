@@ -1,0 +1,71 @@
+a{text-decoration:none;
+}
+ 
+li { display:inline;
+    margin-right:40px;
+}
+nav {
+   background-color: black;
+   font-size:20px;
+   justify-content:right;
+   padding:20px;
+   color:white;
+}
+   
+.container{ display:flex;
+         justify-content:end;
+} 
+ *{box-sizzing: border-box;
+}
+
+.logo-box {
+   display :flex;
+  align-item:center;
+  gap:12px:
+}
+.nav-link{margin-left:auto;
+  display : flex;
+   list-style:none;
+  gap:35px;
+margin-left:auto;
+}
+
+.nav-link{
+  color:white;
+  text-decoration:none;
+font-size: 15px;
+
+}
+
+
+. banner{ 
+     position: relative;
+     width: 100%;
+     max-width: 800px;
+    
+}
+.banner img{
+          width: 100%;
+          height:auto;
+          display: block;
+} 
+.banner-text{ 
+      position :absolute;
+      bottom:20px;
+      left:20px;
+}
+.banner-text h1{ 
+    color:black;
+     font-size: 30px;
+     font-weight:bold;
+     line-height:1.0;
+      margin-top:-500px;
+}
+
+.banner-text P{ 
+    color:black;
+     font-size: 32px;
+     font-weight:bold;
+     line-height:1.0;
+}
+

@@ -1,0 +1,61 @@
+a{text-decoration:none;
+}
+ 
+li { display:inline;
+    margin-right:40px;
+}
+
+nav {
+   background-color: black;
+   font-size:20px;
+   justify-content:right;
+   padding:20px;
+   color:white;
+}
+   
+.container{ display:flex;
+         justify-content:end;
+} 
+ *{box-sizzing: border-box;
+}
+
+
+
+
+
+. banner{ 
+     position: relative;
+     width: 100%;
+     max-width: 800px;
+     margin-top:10px"
+}
+
+.banner img{
+          width: 100%;
+          height:auto;
+          display: block;
+} 
+.banner-text{ 
+      position :absolute;
+      bottom:20px;
+      left:20px;
+}
+.banner-text h1{ 
+    color:black;
+     font-size: 45px;
+     font-weight:bold;
+     line-height:1.2;
+}
+
+.banner-text P{ 
+    color:black;
+     font-size: 32px;
+     font-weight:bold;
+     line-height:1.0;
+}
+
+
+
+
+
+
