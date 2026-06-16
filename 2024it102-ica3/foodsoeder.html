@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="fooddis.css">
+<title> food dis1 </title>
+</head>
+
+<body>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Pie Order Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+    
+            <center><h1>Foods Order Form</h1></center>
+            
+            <form>
+                        <div class="form-group">
+                    <label>1. Full name</label>
+                    <div class="input-row">
+                 <input type="text" name="first_name" placeholder="First Name" required>
+                  <input type="text" name="last_name" placeholder="Last Name" required>
+                    </div>
+                </div>
+
+                                <div class="form-group">
+                    <label>2. Email address</label>
+                    <div class="input-icon">
+                <input type="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                </div>
+
+                                <div class="form-group">
+                    <label>3. Phone number</label>
+                    <div class="input-icon">
+              <input type="tel" name="phone" placeholder="07X XXX XXXX" required>
+                    </div>
+                </div>
+
+                                <div class="form-group">
+                    <label>4. Delivery address</label>
+                    <div class="input-icon">
+                    <input type="text" name="address" placeholder="Address" required>
+                    </div>
+                </div>
+
+                               <div class="form-group">
+    <label>5. Select pie flavor</label>
+    <select name="flavor" required>
+        <option value="food flavor" disabled selected>Please select</option>
+        <option value="Chicken Burger"> Chicken Burger- Rs.850</option>
+        <option value="Cheese Pizza"> Cheese Pizza- Rs.1800 </option>
+        <option value="Pasta"> Pasta- Rs.1000 </option>
+        <option value="Rice">-Rice Rs.1200 </option>
+        <option value="juice"> juice- Rs.450 </option>
+        <option value="French fries">French fries - Rs.1200 </option>
+        <option value="Sandwich">Sandwich - Rs.350 </option>
+        <option value="Kottu"> Kottu- Rs.1200 </option>
+        <option value="Samosa"> Samosa- Rs.150 </option>
+        <option value="Chicken Noodles"> Chicken Noodles- Rs.1250 </option>
+            </select>
+</div>
+
+
+<div class="form-group">
+    <label>6. Quantity</label>
+    <input type="number" name="quantity" required>
+</div>
+                      
+
+     <a href="fooddis.html" class="about-btn">Back to Home
+</a>
+
+        <button type="button" onclick="food()">Confirm Order</button>
+    </div>
+
+    <script>
+        function food() {
+            alert("Order successfully");
+        }
+    </script>
+</body>
+   </html>
+                   
+
+      
